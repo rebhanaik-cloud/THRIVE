@@ -1,4 +1,4 @@
-const API = import.meta.env.VITE_API_URL || 'http://127.0.0.1:8000';
+const API = import.meta.env.VITE_API_URL ?? '';
 export function getToken(){ return localStorage.getItem('thrive_token'); }
 export function setToken(t){ t ? localStorage.setItem('thrive_token',t) : localStorage.removeItem('thrive_token'); }
 export async function request(path, options={}){
